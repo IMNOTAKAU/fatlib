@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fatlib-bio"
+version = "0.1.0"
+description = "Reusable, dependency-free scientific methods for Fat"
+requires-python = ">=3.11"
+license = {file = "LICENSE"}
+readme = "README.md"
+
+[project.urls]
+Repository = "https://github.com/IMNOTAKAU/fatlib"
+
+[tool.setuptools]
+packages = ["fatlib"]
